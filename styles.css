@@ -604,3 +604,13 @@ main .summary-box p,
 main .alert-box p,
 main p.lead,
 main .final-cta p { text-align: center; }
+
+/* FAQ page cards, Rockford /faqs/ style: white card, orange border, + / - toggle (1 Dec 2026) */
+.faq-card { background: #ffffff; border: 1px solid var(--orange); border-radius: 12px; padding: 0; max-width: 920px; margin: 0 auto 16px; overflow: hidden; }
+.faq-card summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px; font-weight: 700; font-size: 18px; cursor: pointer; color: var(--teal-dark); list-style: none; }
+.faq-card summary::-webkit-details-marker { display: none; }
+.faq-card summary::after { content: "+"; color: var(--orange); font-size: 26px; font-weight: 700; line-height: 1; flex: 0 0 auto; }
+.faq-card[open] summary { color: var(--orange); }
+.faq-card[open] summary::after { content: "\2212"; }
+.faq-card .faq-answer { border-top: 1px solid #eeeeee; padding: 20px 24px; }
+.faq-card .faq-answer p { margin: 0; text-align: left; color: #333333; line-height: 1.7; }
