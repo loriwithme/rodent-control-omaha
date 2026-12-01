@@ -614,3 +614,10 @@ main .final-cta p { text-align: center; }
 .faq-card[open] summary::after { content: "\2212"; }
 .faq-card .faq-answer { border-top: 1px solid #eeeeee; padding: 20px 24px; }
 .faq-card .faq-answer p { margin: 0; text-align: left; color: #333333; line-height: 1.7; }
+
+/* Species page stat grid (Truckee-style ID stats, 1 Dec 2026) */
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0 8px; }
+.stat-grid .stat { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 12px; padding: 16px 12px; text-align: center; }
+.stat-grid .stat b { display: block; font-size: 22px; color: var(--teal-dark); margin-bottom: 4px; }
+.stat-grid .stat span { font-size: 13px; color: var(--muted); line-height: 1.4; }
+@media (max-width: 767px) { .stat-grid { grid-template-columns: repeat(2, 1fr); } }
