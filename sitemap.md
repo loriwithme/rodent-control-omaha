@@ -30,7 +30,7 @@
 | /our-process-omaha/ | rodent control process omaha | 0 (content word) | Planned |
 | /rodent-control-faq-omaha/ | rodent control faq omaha | 0 (content word) | Planned |
 | /about-omaha/ | about Rodent Control Omaha | — | Planned |
-| /contact-omaha/ | contact Rodent Control Omaha | — | Planned |
+| /contact-omaha/ | contact Rodent Control Omaha | — | BUILT 1 Dec 2026 |
 | /reviews-omaha/ | rodent control reviews omaha | 0 (content word) | Planned |
 
 Note: the 0 volume service keywords are content words. The volume sits on the main keyword (1,900) plus mice exterminator omaha (70), mouse exterminator omaha (70), mice control omaha (20), mouse control omaha (20), rodent exterminator omaha (10), rodent extermination omaha (10). Total unique related volume: 2,100/mo (see "Omaha Variations" tab in the tracker sheet).
