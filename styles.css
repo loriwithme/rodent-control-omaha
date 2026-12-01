@@ -484,21 +484,36 @@ section.wrap { margin-bottom: 8px; }
   .final-cta { padding: 24px 16px; }
 }
 
-/* Homepage body start: season banner, urgency card, why-different */
+/* Season banner */
 .season-banner { background: #fdf3e3; border-bottom: 1px solid #f3ddba; text-align: center; padding: 16px 0; }
 .season-banner p { margin: 0; font-size: 16px; color: var(--teal-dark); }
 .season-banner a { color: var(--orange); font-weight: 700; }
-.urgency-card { display: flex; gap: 28px; align-items: center; background: #ffffff; border: 1px solid var(--line); border-left: 6px solid var(--orange); border-radius: var(--radius); box-shadow: 0 2px 8px rgba(14, 58, 59, 0.10); padding: 28px; margin: 28px auto; }
-.urgency-card .urgency-text { flex: 1; }
-.urgency-card h2 { margin-top: 0; }
-.urgency-card img { width: 340px; max-width: 100%; border-radius: var(--radius); }
-.urgency-card .urgency-call { color: var(--orange); font-weight: 700; font-size: 18px; }
-.why-diff { display: flex; gap: 32px; align-items: center; }
-.why-diff img { width: 420px; max-width: 100%; border-radius: var(--radius); }
-.why-diff .why-text { flex: 1; }
-.eyebrow { color: var(--orange); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: 13px; margin-bottom: 6px; }
+
+/* Urgency card frame */
+.urgency-card { background: #ffffff; border: 1px solid var(--line); border-left: 6px solid var(--orange); border-radius: var(--radius); box-shadow: 0 2px 8px rgba(14, 58, 59, 0.10); padding: 32px; margin: 28px auto; }
+
+/* Rockford style sections: image left, content right */
+.rock-section { display: flex; gap: 44px; align-items: flex-start; }
+.rock-img { position: relative; flex: 0 0 420px; }
+.rock-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 70% center; border-radius: 16px; display: block; }
+.rock-badge { position: absolute; right: -14px; bottom: 28px; background: var(--orange); color: #ffffff; border-radius: 12px; padding: 16px 18px; text-align: center; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.20); max-width: 190px; }
+.rock-badge .big { display: block; font-size: 32px; font-weight: 800; line-height: 1; }
+.rock-badge .small { display: block; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-top: 5px; line-height: 1.4; }
+.rock-content { flex: 1; min-width: 0; }
+.eyebrow-pill { display: inline-block; background: var(--orange); color: #ffffff; font-size: 12px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; padding: 7px 14px; border-radius: 4px; margin: 0 0 18px; }
+.rock-content h2 { font-size: 40px; line-height: 1.15; margin: 0 0 16px; }
+.icon-items { margin: 26px 0 28px; display: grid; gap: 22px; }
+.icon-item { display: flex; gap: 16px; align-items: flex-start; }
+.icon-item .ic { flex: 0 0 46px; width: 46px; height: 46px; background: #fdf3e3; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; }
+.icon-item h3 { font-size: 17px; margin: 2px 0 4px; }
+.icon-item p { margin: 0; font-size: 15px; color: #3d3d3d; }
+.pill-cta { display: inline-block; background: var(--orange); color: #ffffff; font-weight: 800; font-size: 17px; padding: 14px 30px; border-radius: 999px; box-shadow: 0 6px 16px rgba(232, 89, 12, 0.35); }
+.pill-cta:hover { background: var(--orange-dark); color: #ffffff; }
+.why-diff { padding-top: 40px; padding-bottom: 40px; }
 .hero-center h1 span { display: block; font-size: 0.62em; color: #ffb199; margin-top: 8px; }
-@media (max-width: 767px) {
-  .urgency-card, .why-diff { flex-direction: column; }
-  .urgency-card img, .why-diff img { width: 100%; }
+@media (max-width: 900px) {
+  .rock-section { flex-direction: column; gap: 24px; }
+  .rock-img { flex: 0 0 auto; width: 100%; }
+  .rock-img img { aspect-ratio: 16 / 10; object-position: center; }
+  .rock-content h2 { font-size: 30px; }
 }
