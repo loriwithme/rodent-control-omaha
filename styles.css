@@ -530,3 +530,12 @@ section.wrap { margin-bottom: 8px; }
 .review-card .stars { color: #f5b301; letter-spacing: 3px; font-size: 18px; display: block; margin-bottom: 12px; }
 .review-by { text-align: center; font-weight: 700; margin: 14px 0 0; }
 .trust-note { max-width: 860px; margin: 28px auto 0; text-align: center; color: #3d3d3d; }
+
+/* Comparison table: mentor style, light header, emoji verdicts, Us column highlighted */
+.compare-table thead th { background: #ffffff; color: var(--teal-dark); border-bottom: 2px solid var(--teal-dark); }
+.compare-table tbody tr:nth-child(even) { background: #ffffff; }
+.compare-table tbody td:first-child { font-weight: 700; }
+.compare-table .us-col { background: #e8f4f8; font-weight: 700; }
+.compare-table thead th.us-col { background: #d9edf5; }
+/* Pricing table: prices stand out */
+.price-table td:last-child { font-weight: 700; color: var(--teal-dark); }
