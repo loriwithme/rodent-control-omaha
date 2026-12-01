@@ -517,3 +517,14 @@ section.wrap { margin-bottom: 8px; }
   .rock-img img { aspect-ratio: 16 / 10; object-position: center; }
   .rock-content h2 { font-size: 30px; }
 }
+
+/* Question cards: urgency-card look, uniform headings so all answers line up */
+.question-card { background: #ffffff; border: 1px solid var(--line); border-left: 6px solid var(--orange); border-radius: var(--radius); padding: 28px; box-shadow: 0 2px 8px rgba(14, 58, 59, 0.10); display: flex; flex-direction: column; }
+.question-card .q-ic { flex: 0 0 46px; width: 46px; height: 46px; background: #fdf3e3; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 16px; }
+.question-card h3 { min-height: 3.75em; margin: 0 0 12px; }
+@media (max-width: 1024px) {
+  .question-card h3 { min-height: 2.5em; }
+}
+@media (max-width: 767px) {
+  .question-card h3 { min-height: 0; }
+}
