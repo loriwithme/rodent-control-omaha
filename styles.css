@@ -84,6 +84,11 @@ p { margin: 0 0 16px; }
   padding-top: 12px;
   padding-bottom: 12px;
 }
+.brand img {
+  display: block;
+  height: 36px;
+  width: auto;
+}
 .brand {
   font-size: 19px;
   font-weight: 800;
