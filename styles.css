@@ -317,7 +317,7 @@ main details p { margin: 10px 0 4px; }
 .site-footer a { color: #ffffff; }
 .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
   gap: 28px;
 }
 .footer-grid ul { list-style: none; padding: 0; margin: 0; }
@@ -595,3 +595,12 @@ section.wrap { margin-bottom: 8px; }
   .dark-grid { grid-template-columns: 1fr; }
   .dark-section { padding: 40px 0; }
 }
+
+/* Content in the middle, like the homepage hero (her direction, 1 Dec 2026) */
+main h2 { text-align: center; }
+main section.wrap > p,
+main .intro p,
+main .summary-box p,
+main .alert-box p,
+main p.lead,
+main .final-cta p { text-align: center; }
