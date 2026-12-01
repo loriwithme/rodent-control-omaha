@@ -71,7 +71,7 @@ p { margin: 0 0 16px; }
   background: #ffffff;
   border-bottom: 1px solid var(--line);
 }
-.site-header .wrap { max-width: 1240px; }
+.site-header .wrap { max-width: 1320px; }
 .header-inner {
   display: flex;
   align-items: center;
@@ -80,7 +80,7 @@ p { margin: 0 0 16px; }
   padding-bottom: 12px;
 }
 .brand {
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 800;
   color: var(--teal-dark);
   text-decoration: none;
@@ -88,12 +88,13 @@ p { margin: 0 0 16px; }
 }
 .main-nav {
   display: flex;
-  gap: 16px;
+  gap: 12px;
   margin-left: auto;
   flex-wrap: nowrap;
   align-items: center;
-  font-size: 15px;
+  font-size: 14px;
 }
+.main-nav a.active { color: var(--orange); border-bottom: 2px solid var(--orange); padding-bottom: 2px; }
 .main-nav > a, .main-nav .has-sub summary { white-space: nowrap; }
 .main-nav a {
   color: var(--ink);
