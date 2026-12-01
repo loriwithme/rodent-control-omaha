@@ -29,7 +29,7 @@
 | /rodent-control-cost-omaha/ | rodent control omaha cost | 0 (content word) | BUILT 1 Dec 2026 |
 | /our-process-omaha/ | rodent control process omaha | 0 (content word) | Planned |
 | /rodent-control-faq-omaha/ | rodent control faq omaha | 0 (content word) | Planned |
-| /about-omaha/ | about Rodent Control Omaha | — | Planned |
+| /about-omaha/ | about Rodent Control Omaha | — | BUILT 1 Dec 2026 |
 | /contact-omaha/ | contact Rodent Control Omaha | — | BUILT 1 Dec 2026 |
 | /reviews-omaha/ | rodent control reviews omaha | 0 (content word) | Planned |
 
@@ -135,7 +135,7 @@ Phase 6 candidates (relevant, not yet planned): mouse nest removal cluster (mous
 
 | URL | Purpose |
 |---|---|
-| /privacy/ | Privacy policy |
+| /privacy/ | Privacy policy — BUILT 1 Dec 2026 |
 | /terms/ | Terms of service |
 | /sitemap/ | Human readable sitemap page |
 
