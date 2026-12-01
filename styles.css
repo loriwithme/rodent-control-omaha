@@ -483,3 +483,22 @@ section.wrap { margin-bottom: 8px; }
   th, td { padding: 8px 10px; }
   .final-cta { padding: 24px 16px; }
 }
+
+/* Homepage body start: season banner, urgency card, why-different */
+.season-banner { background: #fdf3e3; border-bottom: 1px solid #f3ddba; text-align: center; padding: 16px 0; }
+.season-banner p { margin: 0; font-size: 16px; color: var(--teal-dark); }
+.season-banner a { color: var(--orange); font-weight: 700; }
+.urgency-card { display: flex; gap: 28px; align-items: center; background: #ffffff; border: 1px solid var(--line); border-left: 6px solid var(--orange); border-radius: var(--radius); box-shadow: 0 2px 8px rgba(14, 58, 59, 0.10); padding: 28px; margin: 28px auto; }
+.urgency-card .urgency-text { flex: 1; }
+.urgency-card h2 { margin-top: 0; }
+.urgency-card img { width: 340px; max-width: 100%; border-radius: var(--radius); }
+.urgency-card .urgency-call { color: var(--orange); font-weight: 700; font-size: 18px; }
+.why-diff { display: flex; gap: 32px; align-items: center; }
+.why-diff img { width: 420px; max-width: 100%; border-radius: var(--radius); }
+.why-diff .why-text { flex: 1; }
+.eyebrow { color: var(--orange); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: 13px; margin-bottom: 6px; }
+.hero-center h1 span { display: block; font-size: 0.62em; color: #ffb199; margin-top: 8px; }
+@media (max-width: 767px) {
+  .urgency-card, .why-diff { flex-direction: column; }
+  .urgency-card img, .why-diff img { width: 100%; }
+}
