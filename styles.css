@@ -596,14 +596,18 @@ section.wrap { margin-bottom: 8px; }
   .dark-section { padding: 40px 0; }
 }
 
-/* Content in the middle, like the homepage hero (her direction, 1 Dec 2026) */
+/* Headings centered; body paragraphs left-aligned for readable lines (her direction, 1 Dec 2026: centered walls of text looked odd in the middle) */
 main h2 { text-align: center; }
-main section.wrap > p,
-main .intro p,
 main .summary-box p,
 main .alert-box p,
 main p.lead,
 main .final-cta p { text-align: center; }
+main section.wrap:not(.summary-box):not(.alert-box):not(.final-cta) > p:not(.lead) { text-align: left; }
+
+/* Inline contextual question card (Our Process page, 1 Dec 2026) */
+.inline-q { background: #fdf3e3; border-left: 4px solid var(--orange); border-radius: 8px; padding: 14px 18px; margin: 20px auto; max-width: 760px; text-align: left; }
+.inline-q p { margin: 0; color: #333333; line-height: 1.7; }
+.inline-q strong { color: var(--teal-dark); }
 
 /* FAQ page cards, Rockford /faqs/ style: white card, orange border, + / - toggle (1 Dec 2026) */
 .faq-card { background: #ffffff; border: 1px solid var(--orange); border-radius: 12px; padding: 0; max-width: 920px; margin: 0 auto 16px; overflow: hidden; }
