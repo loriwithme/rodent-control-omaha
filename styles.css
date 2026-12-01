@@ -249,11 +249,12 @@ p { margin: 0 0 16px; }
   margin: 20px 0;
 }
 .card {
-  background: var(--bg-soft);
+  background: #ffffff;
   border: 1px solid var(--line);
+  border-left: 6px solid var(--orange);
   border-radius: var(--radius);
-  padding: 20px;
-  box-shadow: 0 1px 3px rgba(14, 58, 59, 0.08);
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(14, 58, 59, 0.10);
 }
 .card h3 { margin-top: 0; }
 .card h3 a { color: var(--teal-dark); text-decoration: none; }
@@ -531,3 +532,11 @@ section.wrap { margin-bottom: 8px; }
 
 /* Inline question inside content: bold question line, answer follows below */
 .inline-q { font-size: 18px; font-weight: 700; color: var(--teal-dark); margin: 0 0 10px; }
+
+/* Review cards: mentor style, quote badge, stars, attribution below */
+.reviews-grid { margin-top: 30px; }
+.review-card { position: relative; margin-top: 22px; padding-top: 34px; }
+.quote-badge { position: absolute; top: -22px; left: 20px; width: 44px; height: 44px; background: #ffffff; border: 1px solid var(--line); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700; color: var(--teal-dark); box-shadow: 0 2px 6px rgba(14, 58, 59, 0.12); line-height: 1; padding-top: 8px; }
+.review-card .stars { color: #f5b301; letter-spacing: 3px; font-size: 18px; display: block; margin-bottom: 12px; }
+.review-by { text-align: center; font-weight: 700; margin: 14px 0 0; }
+.trust-note { max-width: 860px; margin: 28px auto 0; text-align: center; color: #3d3d3d; }
