@@ -99,6 +99,7 @@ p { margin: 0 0 16px; }
   font-size: 14px;
 }
 .main-nav a.active { color: var(--orange); border-bottom: 2px solid var(--orange); padding-bottom: 2px; }
+.main-nav .nav-parent.active { color: var(--orange); border-bottom: 2px solid var(--orange); padding-bottom: 2px; }
 .main-nav > a, .main-nav .has-sub .nav-parent { white-space: nowrap; }
 .main-nav a {
   color: var(--ink);
