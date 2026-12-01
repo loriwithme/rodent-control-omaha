@@ -24,6 +24,7 @@
 | /dead-rat-smell-omaha/ | dead rat smell omaha | 0 (content word) | Planned |
 | /mouse-droppings-cleanup-omaha/ | mouse droppings cleanup omaha | 0 (content word) | Planned |
 | /basement-rodent-control-omaha/ | basement rodent control omaha | 0 (content word) | Planned |
+| /rodent-damage-repair-omaha/ | rodent damage repair | 210/mo | BUILT 1 Dec 2026 |
 | /rodent-control-property-managers-omaha/ | rodent control property managers omaha | 0 (content word) | Planned |
 | /rodent-control-cost-omaha/ | rodent control omaha cost | 0 (content word) | BUILT 1 Dec 2026 |
 | /our-process-omaha/ | rodent control process omaha | 0 (content word) | Planned |
@@ -141,12 +142,12 @@ Phase 6 candidates (relevant, not yet planned): mouse nest removal cluster (mous
 ## Page Count
 
 - Homepage: 1
-- Service pages: 15
+- Service pages: 16
 - Species pages: 5
 - Location pages: 16
 - Blog posts: 25
 - Support pages: 3
-- **Total planned: 65 pages** (mentor sites run 51 to 52 pages + 15 to 16 posts)
+- **Total planned: 66 pages** (mentor sites run 51 to 52 pages + 15 to 16 posts)
 
 ## Internal Linking Map
 
