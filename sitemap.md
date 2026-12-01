@@ -25,7 +25,7 @@
 | /mouse-droppings-cleanup-omaha/ | mouse droppings cleanup omaha | 0 (content word) | Planned |
 | /basement-rodent-control-omaha/ | basement rodent control omaha | 0 (content word) | Planned |
 | /rodent-damage-repair-omaha/ | rodent damage repair | 210/mo | BUILT 1 Dec 2026 |
-| /rodent-control-property-managers-omaha/ | rodent control property managers omaha | 0 (content word) | Planned |
+| /rodent-control-property-managers-omaha/ | rodent control property managers omaha | 0 (content word) | BUILT 1 Dec 2026 |
 | /rodent-control-cost-omaha/ | rodent control omaha cost | 0 (content word) | BUILT 1 Dec 2026 |
 | /our-process-omaha/ | rodent control process omaha | 0 (content word) | Planned |
 | /rodent-control-faq-omaha/ | rodent control faq omaha | 0 (content word) | Planned |
@@ -99,7 +99,7 @@ Each post targets one real question from the queries file. Lakeland-style in-bod
 | 9 | /blog/how-to-get-rid-of-mice-in-walls-omaha/ | How to get rid of mice in walls | 5,400/mo |
 | 10 | /blog/how-do-rats-get-in-house-omaha/ | How do rats get into your house | 1,900/mo, comp 9% |
 
-### Phase 3 — Planned (was Phase 2)
+### Phase 3 — BUILT 1 Dec 2026 (was Phase 2)
 
 | # | Post slug | Topic / question |
 |---|---|---|
@@ -109,7 +109,7 @@ Each post targets one real question from the queries file. Lakeland-style in-bod
 | 14 | /blog/can-mice-chew-through-spray-foam/ | Can mice chew through spray foam? |
 | 15 | /blog/how-long-does-it-take-to-get-rid-of-mice/ | How long does it take to get rid of mice? (add -omaha per slug audit) |
 
-### Phase 4 — Planned (was Phase 3)
+### Phase 4 — BUILT 1 Dec 2026 (was Phase 3)
 
 | # | Post slug | Topic / question |
 |---|---|---|
@@ -142,10 +142,10 @@ Phase 6 candidates (relevant, not yet planned): mouse nest removal cluster (mous
 ## Page Count
 
 - Homepage: 1
-- Service pages: 16
+- Service pages: 17
 - Species pages: 5
 - Location pages: 16
-- Blog posts: 25
+- Blog posts: 25 (20 built, 5 planned)
 - Support pages: 3
 - **Total planned: 66 pages** (mentor sites run 51 to 52 pages + 15 to 16 posts)
 
