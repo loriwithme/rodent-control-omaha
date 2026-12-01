@@ -62,6 +62,7 @@ p { margin: 0 0 16px; }
   gap: 8px 28px;
 }
 .topbar a { color: #ffffff; }
+.topbar strong { color: #ffffff; }
 .topbar-social { margin-left: auto; display: flex; gap: 14px; align-items: center; }
 .topbar-social a { display: inline-flex; opacity: 0.9; }
 .topbar-social a:hover { opacity: 1; }
