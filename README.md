@@ -13,7 +13,7 @@ command. Output directory: the repository root.
 
 Replace every placeholder with the real business details:
 
-- [BUSINESS NAME], [PHONE], [EMAIL], [ADDRESS], [DOMAIN], [LICENCE], [HOURS]
+- Rodent Control Omaha, [PHONE], [EMAIL], [ADDRESS], [DOMAIN], [LICENCE], [HOURS]
 - [PRICE RANGE] on service pages (the cost page already uses real
   published market ranges with sources)
 
