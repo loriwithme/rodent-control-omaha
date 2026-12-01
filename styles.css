@@ -99,7 +99,7 @@ p { margin: 0 0 16px; }
   font-size: 14px;
 }
 .main-nav a.active { color: var(--orange); border-bottom: 2px solid var(--orange); padding-bottom: 2px; }
-.main-nav > a, .main-nav .has-sub summary { white-space: nowrap; }
+.main-nav > a, .main-nav .has-sub .nav-parent { white-space: nowrap; }
 .main-nav a {
   color: var(--ink);
   text-decoration: none;
@@ -109,16 +109,13 @@ p { margin: 0 0 16px; }
 
 /* Dropdown menus (mentor style: Services, Species, Service Areas, Resources) */
 .has-sub { position: relative; }
-.has-sub summary {
+.has-sub .nav-parent {
   color: var(--ink);
   font-weight: 600;
   cursor: pointer;
-  list-style: none;
 }
-.has-sub summary::-webkit-details-marker { display: none; }
-.has-sub summary::marker { display: none; }
-.has-sub summary::after { content: " \25BE"; font-size: 12px; }
-.has-sub summary:hover { color: var(--orange); }
+.has-sub .nav-parent::after { content: " \25BE"; font-size: 12px; }
+.has-sub:hover .nav-parent { color: var(--orange); }
 .has-sub .submenu {
   display: none;
   position: absolute;
@@ -133,8 +130,7 @@ p { margin: 0 0 16px; }
   z-index: 60;
 }
 .has-sub:hover .submenu,
-.has-sub:focus-within .submenu,
-.has-sub[open] .submenu { display: block; }
+.has-sub:focus-within .submenu { display: block; }
 .has-sub .submenu a {
   display: block;
   padding: 9px 12px;
@@ -446,16 +442,15 @@ section.wrap { margin-bottom: 8px; }
     border-top: 1px solid var(--line);
   }
   .nav-toggle:checked ~ .main-nav { display: flex; }
-  .main-nav > a, .main-nav .has-sub summary { padding: 10px 0; }
+  .main-nav > a, .main-nav .has-sub .nav-parent { padding: 10px 0; }
   .has-sub .submenu {
     position: static;
-    display: none;
+    display: block;
     border: none;
     box-shadow: none;
     padding: 0 0 8px 16px;
     min-width: 0;
   }
-  .has-sub[open] .submenu { display: block; }
   .header-inner { flex-wrap: wrap; gap: 12px; }
   .brand { font-size: 19px; }
   .btn-call { padding: 10px 14px; font-size: 15px; }
