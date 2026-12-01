@@ -277,19 +277,9 @@ th, td {
 thead th { background: var(--teal-dark); color: #ffffff; }
 tbody tr:nth-child(even) { background: var(--bg-soft); }
 
-/* Process */
-.process { list-style: none; padding: 0; counter-reset: step; }
-.process li {
-  counter-increment: step;
-  border-left: 4px solid var(--orange);
-  padding: 4px 0 4px 20px;
-  margin-bottom: 20px;
-}
-.process h3 { margin-top: 0; }
-.process h3::before {
-  content: counter(step, decimal-leading-zero) ". ";
-  color: var(--orange);
-}
+/* Process steps: numbered cards, Rockford style (dark circle, orange number) */
+.step-card h3 { font-size: 19px; margin-bottom: 8px; }
+.step-num { width: 54px; height: 54px; border-radius: 50%; background: var(--teal-dark); color: var(--orange); font-size: 20px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
 
 /* FAQ accordion (main content only: must not style the nav dropdowns in the header) */
 main details {
