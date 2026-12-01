@@ -191,7 +191,6 @@ p { margin: 0 0 16px; }
 .hero-center h1 { font-size: 52px; }
 .hero-center .hero-sub { margin-left: auto; margin-right: auto; }
 .hero-center .hero-cta { justify-content: center; }
-.hero-center .trust-strip { justify-content: center; }
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 2px;
@@ -200,6 +199,10 @@ p { margin: 0 0 16px; }
   color: #ffb59d;
   margin: 0;
 }
+.trust-bar { background: var(--teal-dark); color: #ffffff; padding: 14px 0; }
+.trust-bar .wrap { display: flex; flex-wrap: wrap; gap: 6px 22px; justify-content: center; align-items: center; font-size: 15px; font-weight: 600; }
+.trust-bar .stars { color: #f5b301; letter-spacing: 3px; font-size: 18px; }
+.trust-bar .dot { color: rgba(255, 255, 255, 0.5); }
 .trust-strip {
   list-style: none;
   display: flex;
