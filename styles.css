@@ -528,3 +528,14 @@ section.wrap { margin-bottom: 8px; }
 .compare-table thead th.us-col { background: #d9edf5; }
 /* Pricing table: prices stand out */
 .price-table td:last-child { font-weight: 700; color: var(--teal-dark); }
+
+/* Dark report card (Lakeland inspection-report style: black panel, orange icon chips) */
+.dark-card { background: #101c1b; border-radius: 16px; padding: 36px; color: #ffffff; }
+.dark-card h2 { color: #ffffff; }
+.dark-card > p { color: #c9d8d8; }
+.dark-items { display: flex; flex-direction: column; gap: 28px; margin-top: 28px; }
+.dark-item { display: flex; gap: 16px; align-items: flex-start; }
+.dark-ic { flex: 0 0 46px; width: 46px; height: 46px; background: var(--orange); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; }
+.dark-item h3 { color: #ffffff; margin: 0 0 6px; }
+.dark-item p { color: #c9d8d8; margin: 0; }
+@media (max-width: 767px) { .dark-card { padding: 24px 20px; } }
