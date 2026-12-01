@@ -528,3 +528,6 @@ section.wrap { margin-bottom: 8px; }
 @media (max-width: 767px) {
   .question-card h3 { min-height: 0; }
 }
+
+/* Inline question inside content: bold question line, answer follows below */
+.inline-q { font-size: 18px; font-weight: 700; color: var(--teal-dark); margin: 0 0 10px; }
