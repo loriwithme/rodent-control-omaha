@@ -400,16 +400,6 @@ figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
 .case-study dl { margin: 0; }
 .case-study dt { font-weight: 700; color: var(--teal-dark); margin-top: 10px; }
 .case-study dd { margin: 0 0 4px; }
-.review {
-  background: var(--bg-soft);
-  border-left: 4px solid var(--teal);
-  border-radius: 0 var(--radius) var(--radius) 0;
-  padding: 18px 22px;
-  margin: 0 0 16px;
-}
-.review p { margin: 0; font-size: 18px; }
-.review footer { font-size: 14px; color: var(--muted); margin-top: 8px; }
-
 /* Polish: focus, selection, spacing */
 a:focus-visible, summary:focus-visible {
   outline: 3px solid var(--orange);
@@ -521,7 +511,7 @@ section.wrap { margin-bottom: 8px; }
 
 /* Question cards: urgency-card look, uniform headings so all answers line up */
 .question-card { background: #ffffff; border: 1px solid var(--line); border-left: 6px solid var(--orange); border-radius: var(--radius); padding: 28px; box-shadow: 0 2px 8px rgba(14, 58, 59, 0.10); display: flex; flex-direction: column; }
-.question-card .q-ic { flex: 0 0 46px; width: 46px; height: 46px; background: #fdf3e3; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 16px; }
+.q-ic { flex: 0 0 46px; width: 46px; height: 46px; background: #fdf3e3; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 16px; }
 .question-card h3 { min-height: 3.75em; margin: 0 0 12px; }
 @media (max-width: 1024px) {
   .question-card h3 { min-height: 2.5em; }
