@@ -17,7 +17,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/favicon.png">
 <link rel="stylesheet" href="/styles.css">
-<link rel="preload" as="image" href="/images/service-inspection.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 641px)" href="/images/service-inspection.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width: 640px)" href="/images/service-inspection-mobile.webp" fetchpriority="high">
+<style>@media (max-width: 640px){.hero-bg{background-image:linear-gradient(180deg, rgba(0, 0, 0, 0.10) 0%, rgba(0, 0, 0, 0.20) 55%, rgba(0, 0, 0, 0.38) 100%),url(/images/service-inspection-mobile.webp)!important}}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -423,7 +425,7 @@
 <section class="wrap">
   <h2>Mouse Droppings: Size, Shape, and Where You Find Them</h2>
   <p>House mouse droppings are 1/8 to 1/4 inch long, rod-shaped, with pointed ends. A single mouse leaves 50 to 75 droppings a day, so a small cluster in a drawer means a mouse has been there for days, not minutes. What do mouse droppings look like next to something familiar? About the size of a grain of rice, dark, and pointed at both ends.</p>
-  <img src="/images/droppings-photo.webp" alt="House mouse droppings next to coins and a ruler for scale" width="655" height="779" loading="lazy">
+  <img src="/images/droppings-photo.webp" alt="House mouse droppings next to coins and a ruler for scale" width="655" height="779" loading="lazy" srcset="/images/droppings-photo-480.webp 480w, /images/droppings-photo.webp 900w" sizes="(max-width: 640px) 480px, 900px">
   <p>House mouse droppings next to coins and a ruler for scale.</p>
   <p>Droppings cluster where mice feed and travel. Mice nest within 30 to 50 feet of food, so check the kitchen first, then the pantry, then the basement, then the attic. Look along walls, in cabinet corners, behind appliances, and near food sources. A cluster in one place means a nest or a regular travel route is nearby. <strong>How many droppings does one mouse leave?</strong> Fifty to 75 a day. If you find a hundred droppings in a drawer, that is two mice for one day, or one mouse for two days. Either way, the mice are active right now. If you can answer what do mouse droppings look like, you can read the whole infestation from the droppings alone. Read our <a href="/mouse-droppings-cleanup-omaha/">droppings cleanup page</a> for the full 8-step protocol.</p>
 </section>

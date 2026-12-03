@@ -17,7 +17,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/favicon.png">
 <link rel="stylesheet" href="/styles.css">
-<link rel="preload" as="image" href="/images/hero-omaha.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 641px)" href="/images/hero-omaha.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width: 640px)" href="/images/hero-omaha-mobile.webp" fetchpriority="high">
+<style>@media (max-width: 640px){.hero-bg{background-image:linear-gradient(180deg, rgba(0, 0, 0, 0.10) 0%, rgba(0, 0, 0, 0.20) 55%, rgba(0, 0, 0, 0.38) 100%),url(/images/hero-omaha-mobile.webp)!important}}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -644,7 +646,7 @@
   <div class="faq-answer"><p>Not through a sealed point. If rodents return through any point we sealed within 90 days, we return at no charge. New gaps can open over time from freeze and thaw, so an annual inspection catches them early.</p></div>
 </details>
   <figure>
-    <img src="/images/before-after-entry.webp" alt="A hole beside a downspout sealed with steel mesh and bolts" loading="lazy">
+    <img src="/images/before-after-entry.webp" alt="A hole beside a downspout sealed with steel mesh and bolts" loading="lazy" srcset="/images/before-after-entry-480.webp 480w, /images/before-after-entry.webp 900w" sizes="(max-width: 640px) 480px, 900px">
     <figcaption>Entry point sealed with steel mesh.</figcaption>
   </figure>
   <details class="faq-card">

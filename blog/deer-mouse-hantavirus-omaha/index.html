@@ -17,7 +17,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/favicon.png">
 <link rel="stylesheet" href="/styles.css">
-<link rel="preload" as="image" href="/images/hero-hantavirus.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 641px)" href="/images/hero-hantavirus.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width: 640px)" href="/images/hero-hantavirus-mobile.webp" fetchpriority="high">
+<style>@media (max-width: 640px){.hero-bg{background-image:linear-gradient(180deg, rgba(0, 0, 0, 0.10) 0%, rgba(0, 0, 0, 0.20) 55%, rgba(0, 0, 0, 0.38) 100%),url(/images/hero-hantavirus-mobile.webp)!important}}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

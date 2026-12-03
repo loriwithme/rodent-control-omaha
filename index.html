@@ -18,7 +18,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/favicon.png">
 <link rel="stylesheet" href="styles.css">
-<link rel="preload" as="image" href="/images/hero-omaha.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 641px)" href="/images/hero-omaha.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width: 640px)" href="/images/hero-omaha-mobile.webp" fetchpriority="high">
+<style>@media (max-width: 640px){.hero-bg{background-image:linear-gradient(180deg, rgba(0, 0, 0, 0.10) 0%, rgba(0, 0, 0, 0.20) 55%, rgba(0, 0, 0, 0.38) 100%),url(/images/hero-omaha-mobile.webp)!important}}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -403,7 +405,7 @@
 <section class="wrap urgency-card">
   <div class="rock-section">
     <div class="rock-img">
-      <img src="/images/service-rat-removal.webp" alt="A technician inspecting a rat burrow hole at a home foundation" width="900" height="600" loading="lazy">
+      <img src="/images/service-rat-removal.webp" alt="A technician inspecting a rat burrow hole at a home foundation" width="900" height="600" loading="lazy" srcset="/images/service-rat-removal-480.webp 480w, /images/service-rat-removal.webp 900w" sizes="(max-width: 640px) 480px, 900px">
       <div class="rock-badge"><span class="big">OCT 21</span><span class="small">First freeze</span></div>
     </div>
     <div class="rock-content">
@@ -441,7 +443,7 @@
 <section class="wrap why-diff">
   <div class="rock-section">
     <div class="rock-img">
-      <img src="/images/area-dundee.webp" alt="Brick bungalow houses on a tree lined street in Dundee, Omaha in autumn" width="900" height="600" loading="lazy">
+      <img src="/images/area-dundee.webp" alt="Brick bungalow houses on a tree lined street in Dundee, Omaha in autumn" width="900" height="600" loading="lazy" srcset="/images/area-dundee-480.webp 480w, /images/area-dundee.webp 900w" sizes="(max-width: 640px) 480px, 900px">
       <div class="rock-badge"><span class="big">60</span><span class="small">Young a year from one mouse pair</span></div>
     </div>
     <div class="rock-content">
@@ -848,11 +850,11 @@
   <p>Photos tell the story faster than words. Each photo shows the same spot before and after. On the left, a gap beside a downspout, sealed with steel mesh. On the right, an attic full of droppings and torn insulation, cleaned and re-insulated. These are example photos. Real photos from completed Omaha rodent control jobs will replace them as jobs finish. No photo on this page is presented as our own work until it is.</p>
   <div class="before-after">
     <figure>
-      <img src="/images/before-after-entry.webp" alt="Before and after photo of a rodent entry point beside a downspout, sealed with steel mesh" width="810" height="533" loading="lazy">
+      <img src="/images/before-after-entry.webp" alt="Before and after photo of a rodent entry point beside a downspout, sealed with steel mesh" width="810" height="533" loading="lazy" srcset="/images/before-after-entry-480.webp 480w, /images/before-after-entry.webp 900w" sizes="(max-width: 640px) 480px, 900px">
       <figcaption>Entry point sealed with steel mesh.</figcaption>
     </figure>
     <figure>
-      <img src="/images/before-after-attic.webp" alt="Before and after photo of an attic cleaned after a rodent infestation, with fresh insulation" width="900" height="390" loading="lazy">
+      <img src="/images/before-after-attic.webp" alt="Before and after photo of an attic cleaned after a rodent infestation, with fresh insulation" width="900" height="390" loading="lazy" srcset="/images/before-after-attic-480.webp 480w, /images/before-after-attic.webp 900w" sizes="(max-width: 640px) 480px, 900px">
       <figcaption>Attic cleaned and re-insulated.</figcaption>
     </figure>
   </div>

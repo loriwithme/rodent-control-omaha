@@ -17,7 +17,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/favicon.png">
 <link rel="stylesheet" href="/styles.css">
-<link rel="preload" as="image" href="/images/service-inspection.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 641px)" href="/images/service-inspection.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width: 640px)" href="/images/service-inspection-mobile.webp" fetchpriority="high">
+<style>@media (max-width: 640px){.hero-bg{background-image:linear-gradient(180deg, rgba(0, 0, 0, 0.10) 0%, rgba(0, 0, 0, 0.20) 55%, rgba(0, 0, 0, 0.38) 100%),url(/images/service-inspection-mobile.webp)!important}}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -417,7 +419,7 @@
   <h2>What Does a Rodent Inspection Cover?</h2>
   <p>A rodent inspection Omaha visit covers the full house from foundation to roofline, inside and out. We check the basement, attic, garage, kitchen, and every pipe, wire, vent, and door gap. Each gap is photographed and mapped, and you keep the photo report with a written plan and price.</p>
   <figure>
-    <img src="/images/service-inspection.webp" alt="A technician checking a basement wall gap for mouse entry during a rodent inspection in Omaha" loading="lazy">
+    <img src="/images/service-inspection.webp" alt="A technician checking a basement wall gap for mouse entry during a rodent inspection in Omaha" loading="lazy" srcset="/images/service-inspection-480.webp 480w, /images/service-inspection.webp 900w" sizes="(max-width: 640px) 480px, 900px">
     <figcaption>A technician checking a basement wall gap for mouse entry during a rodent inspection.</figcaption>
   </figure>
   <p>Outside, we walk the foundation and look for cracks, burrow holes along the slab edge, gaps where pipes and wires enter, dryer vent flaps that hang open, and garage door seals that leave a gap at the corners. We check window wells and basement windows, and we look at the roofline, soffits and attic vents from the ground and from the ladder. Trees and bushes that touch the house get noted too, because mice and rats use them to reach the roof.</p>

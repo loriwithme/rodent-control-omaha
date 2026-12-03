@@ -17,7 +17,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/favicon.png">
 <link rel="stylesheet" href="/styles.css">
-<link rel="preload" as="image" href="/images/area-millard.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 641px)" href="/images/area-millard.webp" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width: 640px)" href="/images/area-millard-mobile.webp" fetchpriority="high">
+<style>@media (max-width: 640px){.hero-bg{background-image:linear-gradient(180deg, rgba(0, 0, 0, 0.10) 0%, rgba(0, 0, 0, 0.20) 55%, rgba(0, 0, 0, 0.38) 100%),url(/images/area-millard-mobile.webp)!important}}</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -431,7 +433,7 @@
 <section class="wrap">
   <div class="rock-section">
     <div class="rock-img">
-      <img src="/images/area-millard.webp" alt="Suburban homes on a tree lined street in La Vista, where mice enter through garage door seals and basement windows" width="900" height="600" loading="lazy">
+      <img src="/images/area-millard.webp" alt="Suburban homes on a tree lined street in La Vista, where mice enter through garage door seals and basement windows" width="900" height="600" loading="lazy" srcset="/images/area-millard-480.webp 480w, /images/area-millard.webp 900w" sizes="(max-width: 640px) 480px, 900px">
     </div>
     <div class="rock-content">
       <p class="eyebrow-pill">La Vista · NE</p>
